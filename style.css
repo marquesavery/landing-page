@@ -108,6 +108,7 @@ button.sign-up {
 
 .card img {
     width: 200px;
+    border-radius: 8px;
 }
 
 .qoute {
@@ -149,6 +150,7 @@ button.sign-up {
     background-color: #3882F6;
     padding: 25px 50px;
     width: 800px;
+    border-radius: 8px;
 }
 
 .call-title {
@@ -166,4 +168,10 @@ button.sign-up {
     color: white;
     margin-top: 10px;
     margin-left: auto;
+}
+
+.footer {
+    color: white;
+    justify-content: center;
+    padding: 25px 0px;
 }
