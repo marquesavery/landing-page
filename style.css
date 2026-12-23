@@ -1,6 +1,8 @@
 body {
     font-family: Roboto;
     margin: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 .header, 
@@ -80,9 +82,9 @@ button.sign-up {
 
 .info {
     display: flex;
-    height: 250px;
     align-items: center;
     flex-direction: column;
+    padding: 50px 0px;
 }
 
 .info-header {
@@ -90,7 +92,7 @@ button.sign-up {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
-    padding: 50px 0px;
+    padding-bottom: 50px;
     
 }
 
@@ -111,7 +113,9 @@ button.sign-up {
 .qoute {
     display: flex;
     background-color: #E5E7EB;
-    height: 250px;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
 }
 
 .qoute-text {
@@ -119,5 +123,47 @@ button.sign-up {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+    
 }
 
+.qoute-author {
+    display: flex;
+    justify-content: end;
+    font-weight: 900;
+}
+
+.qoute-text,
+.qoute-author {
+    width: 800px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 75px 0px;
+}
+
+.call-to-action-content {
+    display: flex;
+    background-color: #3882F6;
+    padding: 25px 50px;
+    width: 800px;
+}
+
+.call-title {
+    font-weight: 900;
+    color: white;
+}
+
+.call-sign-up {
+    color: white;
+}
+
+.sign-up-button {
+    background: #3882F6;
+    border: 2px solid white;
+    color: white;
+    margin-top: 10px;
+    margin-left: auto;
+}
