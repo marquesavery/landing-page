@@ -1,0 +1,123 @@
+body {
+    font-family: Roboto;
+    margin: 0;
+}
+
+.header, 
+.hero,
+.footer {
+    display: flex;
+    background-color: #1F2937;
+    padding: 0px 200px;
+}
+
+.header {
+    justify-content: space-between;
+    height: 100px;
+    padding-top: 10px;
+}
+
+.header-logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.header-links {
+    display: flex;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  gap: 10px;
+  padding: 0px;
+  margin: 0px;
+}
+
+a {
+    font-size: 18px;
+    color: #E5E7EB;
+    text-decoration: none;
+}
+
+.hero {
+    height: 250px;
+    align-items: center;
+}
+
+.hero-main {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero-left {
+    padding-right: 20px;
+}
+
+.hero-secondary {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+button.sign-up {
+  background: #3882F6;
+  border: 1px solid #3882F6;
+  color: white;
+  margin-top: 10px;
+}
+
+.hero img {
+    width: 300px;
+    height: auto;
+}
+
+.info {
+    display: flex;
+    height: 250px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.info-header {
+    display: flex;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding: 50px 0px;
+    
+}
+
+.info-card {
+    display: flex;
+    gap: 50px;
+    
+}
+
+.card {
+    width: 200px;
+}
+
+.card img {
+    width: 200px;
+}
+
+.qoute {
+    display: flex;
+    background-color: #E5E7EB;
+    height: 250px;
+}
+
+.qoute-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
